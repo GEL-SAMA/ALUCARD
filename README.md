@@ -28,6 +28,8 @@
 #### > [INSTEGRAM](https://www.instagram.com/kng_gilgamesh/) <
 #### > [WHATSAPP](https://wa.me/+213676116609) <
 
+#### > [تصفح موقع مشروع](https://gel-sama.github.io/ALUCARD/) <
+
 </div>
 
 <hr>
